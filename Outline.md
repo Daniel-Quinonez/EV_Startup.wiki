@@ -5,7 +5,7 @@ To define affordability we will rate each company's cheapest model and evaluate 
 
 The monthly budget per tax bracket has been calculated as:
 ----------------------------------------------------------
-(15 percent of monthly income)
+(15 percent of monthly income) <br />
 856.25 * .15 = $128.44 <br />
 3481.25 * .15 = $522.19 <br />
 7422.92 * .15 = $1113.44 <br />

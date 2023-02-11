@@ -1,4 +1,16 @@
 Our model will utilize data including affordability, profitability, consumer market, efficiency, total production/time to produce, reliability, recession/inflation, and over-saturation. 
 
 
-To define affordability we will rate each company's cheapest model and evaluate its lease for each tax bracket's monthly income. The monthly payment is calculated using a 15% down payment (We are assuming the consumer has saved up) and a loan term of 60 months. If the payment is less than 15% of the consumer's monthly income, it would be deemed as affordable. The statistic will be on a scale of 1-7, 7 meaning it is affordable for all tax brackets and 1 meaning it is only feasible for those in the highest bracket.
+To define affordability we will rate each company's cheapest model and evaluate its lease for each tax bracket's monthly income. The monthly payment is calculated using a 15% down payment (We are assuming the consumer has saved up) and a loan term of 60 months. If the payment is less than 15% of the consumer's monthly income, it would be deemed affordable. The statistic will be on a scale of 1-7, 7 meaning it is affordable for all tax brackets and 1 meaning it is only feasible for those in the highest bracket.
+
+The monthly budget per tax bracket has been calculated as:
+----------------------------------------------------------
+(15 percent of monthly income)
+856.25 * .15 = $128.44
+3481.25 * .15 = $522.19
+7422.92 * .15 = $1113.44
+14170.83 * .15 = $2125.62
+17995.83 * .15 = $2699.37
+44916.67 * .15 = $6737.50
+50000 * .15 = $7500
+----------------------------------------------------------

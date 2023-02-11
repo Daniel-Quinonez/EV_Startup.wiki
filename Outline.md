@@ -1,1 +1,1 @@
-Our model will utilize data including affordability, operation cost, consumer market, efficiency, reliability, recession/inflation, and over saturation 
+Our model will utilize data including affordability, profitability, consumer market, efficiency,total production/time to produce, reliability, recession/inflation, and over saturation 

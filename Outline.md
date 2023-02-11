@@ -14,3 +14,7 @@ The monthly budget per tax bracket has been calculated as:
 44916.67 * .15 = $6737.50 <br />
 50000 * .15 = $7500 <br />
 ----------------------------------------------------------
+
+
+Use of synthetic data
+Unfortunately, car manufacturers (especially startups) are rather sneaky about their numbers on certain models, which could explain the skepticism towards them, so our original data scraping sample size was rather small. So to further train our model we have employed the use of synthetic data. 

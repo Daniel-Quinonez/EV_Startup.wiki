@@ -16,5 +16,4 @@ The monthly budget per tax bracket has been calculated as:
 
 
 
-Use of synthetic data
-Unfortunately, car manufacturers (especially startups) are rather sneaky about their numbers on certain models, which could explain the skepticism towards them, so our original data scraping sample size was rather small. So to further train our model we have employed the use of synthetic data. However, in order to preserve as much accuracy, the synthesized data had its affordability removed, which is fair in this case, as there is a clear correlation (.9) between affordability and profitability.  
+Our original approach was to use some sort of linear regression model, however, if you look at our notebook's heat map, the correlations are not strong enough to use said model. Instead, we used a random forest classification model with profitability indicating a 1 (profitable) or 0 (not profitable).
